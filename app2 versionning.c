@@ -24,7 +24,7 @@ int main(){
      }
      moy=somme/cpt;
      printf("la moyenne est: %f",moy);
-     printf("Le nombre de nombre impair est : %d",moyimp);
+     printf("Le nombre de nombre impair est : %f",moyimp),
 
 
 
