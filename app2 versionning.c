@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
-    int n,x,somme=0,cpt=0;
-    float moy;
+    int n,x,somme=0,cpt=0,cptimpair=0;
+    float moy,moyimp;
     do{
             printf("combien de nombres voulez-vous saisir:");
             scanf("%d",&n);
@@ -18,9 +18,14 @@ int main(){
         cpt++ ;
 
      }
+     if(x%2!=0){
+        cptimpair++
+     }
      }
      moy=somme/cpt;
      printf("la moyenne est: %f",moy);
+     printf("Le nombre de nombre impair est : %f",moyimp),
+
 
 
 
